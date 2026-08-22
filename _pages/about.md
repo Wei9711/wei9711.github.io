@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am **Wei Duan (Member, IEEE)**. I received my Ph.D. degree from the [University of Technology Sydney](https://www.uts.edu.au/), Ultimo, NSW, Australia, where I was supervised by [Prof. Jie Lu](https://www.uts.edu.au/staff/jie.lu) and [Dr. Junyu Xuan](https://www.uts.edu.au/staff/junyu.xuan). I am currently a Postdoctoral Research Fellow at the [Australian Artificial Intelligence Institute (AAII)](https://www.uts.edu.au/research/centres/australian-artificial-intelligence-institute), University of Technology Sydney.
+I am **Wei Duan**. I received my Ph.D. degree from the [University of Technology Sydney](https://www.uts.edu.au/), Ultimo, NSW, Australia, where I was supervised by [Prof. Jie Lu](https://www.uts.edu.au/staff/jie.lu) and [Dr. Junyu Xuan](https://www.uts.edu.au/staff/junyu.xuan). I am currently a Postdoctoral Research Fellow at the [Australian Artificial Intelligence Institute (AAII)](https://www.uts.edu.au/research/centres/australian-artificial-intelligence-institute), University of Technology Sydney.
 
 I have published more than 10 papers in leading journals and conferences, including NeurIPS, ICML, AAAI, IJCAI, AAMAS, *IEEE Transactions on Neural Networks and Learning Systems* (TNNLS), and *Transactions on Machine Learning Research* (TMLR). My research interests include multi-agent reinforcement learning and graph neural networks. In particular, I develop graph-based learning methods that help intelligent agents decide **who to coordinate with, what to communicate, and how to adapt** in dynamic multi-agent systems.
 
