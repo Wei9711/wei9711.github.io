@@ -122,3 +122,25 @@ html[data-theme="dark"] {
 @media (max-width: 640px) {
   .publications-intro { align-items: flex-start; flex-direction: column; }
 }
+
+
+/* Publication detail metadata */
+.page__authors {
+  margin: .75rem 0 .2rem;
+  color: var(--global-text-color);
+  line-height: 1.55;
+}
+
+.page__venue {
+  margin: .2rem 0 1.25rem;
+  color: var(--global-text-color-light);
+  line-height: 1.55;
+}
+
+
+.publication-card__authors {
+  margin: -.1rem 0 .75rem !important;
+  color: var(--profile-muted);
+  font-size: .78rem !important;
+  line-height: 1.5;
+}

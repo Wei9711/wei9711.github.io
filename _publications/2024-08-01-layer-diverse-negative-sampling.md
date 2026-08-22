@@ -1,11 +1,13 @@
 ---
 title: "Layer-diverse Negative Sampling for Graph Neural Networks"
+authors: "**Wei Duan**, Jie Lu, Yu Guang Wang, Junyu Xuan"
 collection: publications
 category: manuscripts
 permalink: /publication/2024-08-01-layer-diverse-negative-sampling
 excerpt: 'We propose a layer-diverse negative sampling method for GNNs that uses a sampling matrix within a determinantal point process to generate diverse negative samples, improving learning performance and mitigating over-smoothing and over-squashing issues.'
 date: 2024-08-01
 venue: 'Transactions on Machine Learning Research'
+venue_full: "Transactions on Machine Learning Research (TMLR), 2024"
 paperurl: 'https://openreview.net/forum?id=WOrdoKbxh6'
 # citation: 'Wei Duan, Jie Lu, Yu Guang Wang, Junyu Xuan. (2024). &quot;Layer-diverse Negative Sampling for Graph Neural Networks.&quot; <i>Transactions on Machine Learning Research</i>, 2024.'
 ---

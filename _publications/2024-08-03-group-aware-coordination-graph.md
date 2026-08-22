@@ -1,11 +1,13 @@
 ---
 title: "Group-Aware Coordination Graph for Multi-Agent Reinforcement Learning"
+authors: "**Wei Duan**, Jie Lu, Junyu Xuan"
 collection: publications
 category: conferences
 permalink: /publication/2024-12-02-group-aware-coordination-graph
 excerpt: 'We propose GACG, a method that infers group-aware coordination graphs capturing both agent-pair relations and group-level dependencies from behavior patterns, improving agent collaboration in MARL.'
 date: 2024-12-02
 venue: 'IJCAI 2024'
+venue_full: "Thirty-Third International Joint Conference on Artificial Intelligence (IJCAI 2024)"
 paperurl: 'https://www.ijcai.org/proceedings/2024/434'
 code: 'https://github.com/Wei9711/GACG'
 # citation: 'Wei Duan, Jie Lu, Junyu Xuan. (2024). &quot;Group-Aware Coordination Graph for Multi-Agent Reinforcement Learning.&quot; <i>Proceedings of the Thirty-Third International Joint Conference on Artificial Intelligence (IJCAI 2024)</i>, 3926-3934.'
