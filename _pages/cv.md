@@ -7,35 +7,29 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+Appointments
+======
+* **Postdoctoral Researcher**, Australian Artificial Intelligence Institute, University of Technology Sydney, 2026 – Present
 
 Education
 ======
-* **Ph.D. in Computer Science**, University of Technology Sydney, 2022 – Present
+* **Ph.D. in Computer Science**, University of Technology Sydney, 2022 – 2026
   * Advisors: Prof. Jie Lu and Dr. Junyu Xuan
 * **M.S. in Computer Science**, University of Technology Sydney, 2020 – 2022
 * **B.S. in Computer Science**, Tongji University, 2016 – 2020
 
+Research Interests
+======
+Graph-based multi-agent reinforcement learning; networked multi-agent systems; communication-efficient coordination; graph neural networks; uncertainty-aware graph learning.
+
 Publications
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
+<ul>{% for post in site.publications reversed %}
+  {% include archive-single-cv.html %}
+{% endfor %}</ul>
+
 Professional Activities
 ======
-**Reviewer for Conferences:**
-* NeurIPS 2025
-* AAAI 2026, 2025, 2024, 2023
-* IJCAI 2024
-* ACM MM 2024
+**Conference reviewer:** NeurIPS; AAAI; IJCAI; ACM Multimedia.
 
-**Reviewer for Journals:**
-* IEEE Transactions on Neural Networks and Learning Systems
-* IEEE Transactions on Systems, Man and Cybernetics: Systems
-* Transactions on Machine Learning Research
-* Expert Systems With Applications
-* Knowledge-Based Systems
-* Information Fusion 
-* Neural Networks
-* Neurocomputing
+**Journal reviewer:** IEEE Transactions on Pattern Analysis and Machine Intelligence; IEEE Transactions on Neural Networks and Learning Systems; IEEE Transactions on Cybernetics; IEEE Transactions on Knowledge and Data Engineering; IEEE Transactions on Network Science and Engineering; ACM Transactions on Information Systems; ACM Transactions on Knowledge Discovery from Data; Transactions on Machine Learning Research; Pattern Recognition; Neural Networks; Knowledge-Based Systems.
