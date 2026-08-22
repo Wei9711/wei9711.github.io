@@ -136,3 +136,11 @@ html[data-theme="dark"] {
   color: var(--global-text-color-light);
   line-height: 1.55;
 }
+
+
+.publication-card__authors {
+  margin: -.1rem 0 .75rem !important;
+  color: var(--profile-muted);
+  font-size: .78rem !important;
+  line-height: 1.5;
+}
