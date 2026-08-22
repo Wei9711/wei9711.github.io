@@ -1,11 +1,13 @@
 ---
 title: "Graph Convolutional Neural Networks With Diverse Negative Samples via Decomposed Determinant Point Processes"
+authors: "**Wei Duan**, Junyu Xuan, Maoying Qiao, Jie Lu"
 collection: publications
 category: manuscripts
 permalink: /publication/2024-12-01-gcn-diverse-negative-samples
 excerpt: 'We propose SDGCN, a method that uses quality-diversity decomposition in determinant point processes (DPPs) with shortest-path-based sampling to efficiently obtain diverse negative samples for graph convolutional neural networks.'
 date: 2024-12-01
 venue: 'IEEE Transactions on Neural Networks and Learning Systems'
+venue_full: "IEEE Transactions on Neural Networks and Learning Systems (TNNLS), 2024"
 paperurl: 'https://doi.org/10.1109/TNNLS.2023.3312307'
 code: 'https://github.com/Wei9711/NegGCNs'
 # citation: 'Wei Duan, Junyu Xuan, Maoying Qiao, Jie Lu. (2024). &quot;Graph Convolutional Neural Networks With Diverse Negative Samples via Decomposed Determinant Point Processes.&quot; <i>IEEE Transactions on Neural Networks and Learning Systems</i>, 35(12), 18160-18171.'

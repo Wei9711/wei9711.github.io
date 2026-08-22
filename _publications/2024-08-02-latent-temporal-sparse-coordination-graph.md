@@ -1,11 +1,13 @@
 ---
 title: "Inferring Latent Temporal Sparse Coordination Graph for Multiagent Reinforcement Learning"
+authors: "**Wei Duan**, Jie Lu, Junyu Xuan"
 collection: publications
 category: manuscripts
 permalink: /publication/2025-08-01-latent-temporal-sparse-coordination-graph
 excerpt: 'We propose LTS-CG, a method that infers latent temporal sparse coordination graphs for MARL by leveraging historical observations, addressing limitations of existing graph learning methods and improving agent coordination.'
 date: 2025-08-01
 venue: 'IEEE Transactions on Neural Networks and Learning Systems'
+venue_full: "IEEE Transactions on Neural Networks and Learning Systems (TNNLS), 2025"
 paperurl: 'https://doi.org/10.1109/TNNLS.2024.3513402'
 code: 'https://github.com/Wei9711/LTSCG'
 # citation: 'Wei Duan, Jie Lu, Junyu Xuan. (2025). &quot;Inferring Latent Temporal Sparse Coordination Graph for Multiagent Reinforcement Learning.&quot; <i>IEEE Transactions on Neural Networks and Learning Systems</i>, 36(8), 14358-14370.'

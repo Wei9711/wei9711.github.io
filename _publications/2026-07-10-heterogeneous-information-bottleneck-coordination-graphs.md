@@ -1,11 +1,13 @@
 ---
 title: "Heterogeneous Information-Bottleneck Coordination Graphs for Multi-Agent Reinforcement Learning"
+authors: "**Wei Duan**, Junyu Xuan, En Yu, Xiaoyu Yang, Jie Lu"
 collection: publications
 category: manuscripts
 permalink: /publication/2026-07-10-heterogeneous-information-bottleneck-coordination-graphs
 excerpt: 'We propose HIBCG, a group-aware information-bottleneck framework that jointly learns which coordination edges should exist and how much task-relevant information each edge should carry.'
 date: 2026-07-10
 venue: 'arXiv preprint'
+venue_full: "arXiv preprint arXiv:2605.17393 (2026)"
 paperurl: 'https://arxiv.org/abs/2605.17393'
 code: 'https://github.com/Wei9711/HIBCG'
 ---

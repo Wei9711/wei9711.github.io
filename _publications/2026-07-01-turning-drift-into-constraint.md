@@ -1,11 +1,13 @@
 ---
 title: "Turning Drift into Constraint: Robust Reasoning Alignment in Non-Stationary Multi-Stream Environments"
+authors: "Xiaoyu Yang, En Yu, **Wei Duan**, Jie Lu"
 collection: publications
 category: conferences
 permalink: /publication/2026-07-01-turning-drift-into-constraint
 excerpt: 'We propose Autonomous Preference Optimization (APO), which treats disagreement among evolving source-model reasoning streams as dynamic negative constraints for robust, label-free reasoning alignment.'
 date: 2026-07-01
 venue: 'ICML 2026'
+venue_full: "Forty-Third International Conference on Machine Learning (ICML 2026)"
 paperurl: 'https://icml.cc/virtual/2026/poster/62120'
 code: 'https://github.com/XiaoyuYoung/APO'
 ---

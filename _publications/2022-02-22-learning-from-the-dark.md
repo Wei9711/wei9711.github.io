@@ -1,11 +1,13 @@
 ---
 title: "Learning from the Dark: Boosting Graph Convolutional Neural Networks with Diverse Negative Samples"
+authors: "**Wei Duan**, Junyu Xuan, Maoying Qiao, Jie Lu"
 collection: publications
 category: conferences
 permalink: /publication/2022-02-22-learning-from-the-dark
 excerpt: 'We propose D2GCN, a method that uses Determinant Point Process (DPP) to select diverse negative samples for graph convolutional neural networks, improving node representation learning and alleviating over-smoothing.'
 date: 2022-02-22
 venue: 'AAAI 2022'
+venue_full: "Thirty-Sixth AAAI Conference on Artificial Intelligence (AAAI 2022)"
 paperurl: 'https://doi.org/10.1609/aaai.v36i6.20608'
 code: 'https://github.com/Wei9711/NegGCNs'
 # citation: 'Wei Duan, Junyu Xuan, Maoying Qiao, Jie Lu. (2022). &quot;Learning from the Dark: Boosting Graph Convolutional Neural Networks with Diverse Negative Samples.&quot; <i>Proceedings of the AAAI Conference on Artificial Intelligence</i>, 36(6), 6550-6558.'

@@ -1,11 +1,13 @@
 ---
 title: "Bandwidth-constrained Variational Message Encoding for Cooperative Multi-agent Reinforcement Learning"
+authors: "**Wei Duan**, Jie Lu, En Yu, Junyu Xuan"
 collection: publications
 category: conferences
 permalink: /publication/2026-05-01-bandwidth-constrained-variational-message-encoding
 excerpt: 'We propose BVME, a variational message encoding module for cooperative MARL that enforces bandwidth constraints while preserving coordination performance.'
 date: 2026-05-01
 venue: 'AAMAS 2026'
+venue_full: "25th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2026)"
 paperurl: 'https://doi.org/10.65109/QXVZ8292'
 code: 'https://github.com/Wei9711/HIBCG'
 citation: 'Wei Duan, Jie Lu, En Yu, and Junyu Xuan. 2026. Bandwidth-constrained Variational Message Encoding for Cooperative Multi-agent Reinforcement Learning. In Proc. of the 25th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2026), Paphos, Cyprus, May 25 – 29, 2026, IFAAMAS, 10 pages. https://doi.org/10.65109/QXVZ8292'

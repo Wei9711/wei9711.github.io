@@ -1,11 +1,13 @@
 ---
 title: "Bayesian Ego-graph Inference for Networked Multi-Agent Reinforcement Learning"
+authors: "**Wei Duan**, Jie Lu, Junyu Xuan"
 collection: publications
 category: conferences
 permalink: /publication/2025-12-01-bayesian-ego-graph-inference
 excerpt: 'We propose BayesG, a decentralized actor-critic framework that learns sparse, context-aware interaction structures via Bayesian variational inference for networked multi-agent reinforcement learning.'
 date: 2025-12-01
 venue: 'NeurIPS 2025'
+venue_full: "Thirty-Ninth Annual Conference on Neural Information Processing Systems (NeurIPS 2025)"
 paperurl: 'https://openreview.net/forum?id=3qeTs05bRL'
 code: 'https://github.com/Wei9711/BayesG'
 # citation: 'Wei Duan, Jie Lu, Junyu Xuan. (2025). &quot;Bayesian Ego-graph Inference for Networked Multi-Agent Reinforcement Learning.&quot; <i>Proceedings of the Thirty-Ninth Annual Conference on Neural Information Processing Systems (NeurIPS 2025)</i>.'
