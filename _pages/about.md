@@ -1,61 +1,131 @@
 ---
+layout: home
 permalink: /
 title: "Wei Duan"
-author_profile: true
-redirect_from: 
+excerpt: "Postdoctoral researcher working on graph-based multi-agent reinforcement learning and graph neural networks."
+author_profile: false
+redirect_from:
   - /about/
   - /about.html
 ---
 
-Welcome! I am a PhD student at the [University of Technology Sydney](https://www.uts.edu.au/), working under the supervision of [Prof. Jie Lu](https://www.uts.edu.au/staff/jie.lu) and [Dr. Junyu Xuan](https://www.uts.edu.au/staff/junyu.xuan).
+<section class="profile-hero" aria-labelledby="profile-title">
+  <div class="profile-hero__content">
+    <p class="eyebrow">Postdoctoral Researcher · Artificial Intelligence</p>
+    <h1 id="profile-title" itemprop="name">Wei Duan</h1>
+    <p class="profile-hero__lead" itemprop="description">
+      I develop graph-based learning methods that help intelligent agents decide
+      <strong>who to coordinate with, what to communicate, and how to adapt</strong>
+      in dynamic multi-agent systems.
+    </p>
+    <p class="profile-hero__affiliation">
+      Australian Artificial Intelligence Institute (AAII)<br>
+      University of Technology Sydney
+    </p>
+    <div class="profile-actions" aria-label="Profile links">
+      <a class="profile-button profile-button--primary" href="mailto:wei.duan@uts.edu.au">Email me</a>
+      <a class="profile-button" href="https://scholar.google.com/citations?user=Vtef9-gAAAAJ&amp;hl=en">Google Scholar</a>
+      <a class="profile-button" href="https://github.com/Wei9711">GitHub</a>
+      <a class="profile-button" href="{{ '/cv/' | relative_url }}">CV</a>
+    </div>
+  </div>
+  <div class="profile-hero__portrait">
+    <div class="portrait-frame">
+      <img src="{{ '/images/Wei Duan_Photo_Sqr.jpg' | relative_url }}" alt="Portrait of Wei Duan" width="360" height="360" itemprop="image">
+    </div>
+    <div class="focus-note">
+      <span class="focus-note__label">Current focus</span>
+      <span>Structured intelligence for scalable, communication-efficient MARL</span>
+    </div>
+  </div>
+</section>
 
-Research Interests
-======
-## Graph-based MARL
+<section class="home-section" id="research" aria-labelledby="research-title">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">Research</p>
+      <h2 id="research-title">Learning the structure of cooperation</h2>
+    </div>
+    <p>My research sits at the intersection of multi-agent reinforcement learning, graph representation learning, and uncertainty-aware communication.</p>
+  </div>
 
-My work on Multi-agent Reinforcement Learning (MARL) focuses on addressing coordination challenges in cooperative multi-agent systems. The core idea is **learning dynamic effective graphs in MARL**, where graph-based coordination mechanisms capture agent dependencies and enable effective knowledge exchange through adaptive interaction structures.
+  <div class="research-grid">
+    <article class="research-card">
+      <span class="research-card__number">01</span>
+      <h3>Adaptive coordination graphs</h3>
+      <p>Learning sparse, temporal, and group-aware interaction structures rather than assuming a fixed communication graph.</p>
+      <p class="research-card__tags">Dynamic graphs · Temporal dependencies · Group structure</p>
+    </article>
+    <article class="research-card">
+      <span class="research-card__number">02</span>
+      <h3>Efficient multi-agent communication</h3>
+      <p>Controlling both communication topology and message content under realistic bandwidth and decentralization constraints.</p>
+      <p class="research-card__tags">Information bottlenecks · Networked MARL · Scalability</p>
+    </article>
+    <article class="research-card">
+      <span class="research-card__number">03</span>
+      <h3>Expressive graph learning</h3>
+      <p>Using diverse negative information to improve message-passing GNNs and mitigate over-smoothing and over-squashing.</p>
+      <p class="research-card__tags">GNNs · DPP sampling · Graph topology</p>
+    </article>
+  </div>
+</section>
 
-<details>
-<summary><strong style="font-size: 0.85em;">Related Publications</strong></summary>
+<section class="home-section" id="selected-work" aria-labelledby="selected-work-title">
+  <div class="section-heading section-heading--compact">
+    <div>
+      <p class="eyebrow">Selected work</p>
+      <h2 id="selected-work-title">Recent publications</h2>
+    </div>
+    <a class="section-link" href="{{ '/publications/' | relative_url }}">View all publications <span aria-hidden="true">→</span></a>
+  </div>
 
-<div markdown="1">
+  <div class="selected-work-list">
+    <article class="selected-work">
+      <div class="selected-work__venue"><span>AAMAS</span><strong>2026</strong></div>
+      <div>
+        <h3><a href="{{ '/publication/2026-05-01-bandwidth-constrained-variational-message-encoding' | relative_url }}">Bandwidth-constrained Variational Message Encoding for Cooperative MARL</a></h3>
+        <p>Principled message compression that preserves coordination performance while using substantially fewer message dimensions.</p>
+      </div>
+    </article>
+    <article class="selected-work">
+      <div class="selected-work__venue"><span>NeurIPS</span><strong>2025</strong></div>
+      <div>
+        <h3><a href="{{ '/publication/2025-12-01-bayesian-ego-graph-inference' | relative_url }}">Bayesian Ego-graph Inference for Networked MARL</a></h3>
+        <p>Decentralized, uncertainty-aware graph inference for scalable coordination over physical networks.</p>
+      </div>
+    </article>
+    <article class="selected-work">
+      <div class="selected-work__venue"><span>TNNLS</span><strong>2025</strong></div>
+      <div>
+        <h3><a href="{{ '/publication/2025-08-01-latent-temporal-sparse-coordination-graph' | relative_url }}">Inferring Latent Temporal Sparse Coordination Graph</a></h3>
+        <p>Temporal graph inference from agents’ historical observations with sparse, end-to-end coordination.</p>
+      </div>
+    </article>
+    <article class="selected-work">
+      <div class="selected-work__venue"><span>IJCAI</span><strong>2024</strong></div>
+      <div>
+        <h3><a href="{{ '/publication/2024-12-02-group-aware-coordination-graph' | relative_url }}">Group-Aware Coordination Graph for MARL</a></h3>
+        <p>Jointly models agent-pair relations and higher-order behavioural groups for cooperative decision-making.</p>
+      </div>
+    </article>
+  </div>
+</section>
 
-- **[LTS-CG (IEEE TNNLS 2025)](/publication/2025-08-01-latent-temporal-sparse-coordination-graph)**: Proposed a latent temporal sparse coordination graph method that infers sparse coordination graphs from historical observations, addressing limitations of existing graph learning methods that rely solely on one-step observations. The approach incorporates Predict-Future and Infer-Present mechanisms to construct temporal graphs, promoting effective agent collaboration. [[Paper](https://doi.org/10.1109/TNNLS.2024.3513402)] [[Code](https://github.com/Wei9711/LTSCG)]
-
-- **[GACG (IJCAI 2024)](/publication/2024-08-03-group-aware-coordination-graph)**: Proposed a group-aware coordination graph method that captures both agent-pair relations and group-level dependencies from behavior patterns. The approach uses graph convolution for information exchange and introduces a group distance loss to promote group cohesion and specialization. [[Paper](https://www.ijcai.org/proceedings/2024/434)] [[Code](https://github.com/Wei9711/GACG)]
-
-- **[BayesG (NeurIPS 2025)](/publication/2025-12-01-bayesian-ego-graph-inference)**: Proposed a decentralized actor-critic framework for networked MARL that learns sparse, context-aware interaction structures via Bayesian variational inference. Each agent operates over an ego-graph and samples a latent communication mask to guide message passing and policy computation, enabling agents to jointly learn both interaction topology and decision-making strategies. [[Paper](https://openreview.net/forum?id=3qeTs05bRL)] [[Code](https://github.com/Wei9711/BayesG)]
-
-- **[BVME (AAMAS 2026)](/publication/2026-05-01-bandwidth-constrained-variational-message-encoding)**: Introduced a bandwidth-constrained variational message encoding module that treats inter-agent messages as samples from Gaussian posteriors regularized via KL divergence, enabling principled control over communication bandwidth while preserving coordination performance in cooperative MARL. [[Paper](https://doi.org/10.65109/QXVZ8292)]
-</div>
-
-</details>
-
-## Diverse Negative Sampling in GNNs
-
-My work on Graph Neural Networks (GNNs) focuses on addressing fundamental limitations of traditional message-passing GNNs, particularly over-smoothing and over-squashing problems. The core idea is **using Determinant Point Process (DPP) to achieve diverse negative sampling**, which helps alleviate these problems by incorporating contrasting information from non-neighboring nodes into graph convolution operations. 
-
-<details>
-<summary><strong style="font-size: 0.85em;">Related Publications</strong></summary>
-
-<div markdown="1">
-
-- **[D2GCN (AAAI 2022)](/publication/2022-02-22-learning-from-the-dark)**: Introduced a Determinant Point Process (DPP)-based approach using DFS paths to select diverse negative samples from non-neighboring nodes, improving node representation learning. [[Paper](https://doi.org/10.1609/aaai.v36i6.20608)] [[Code](https://github.com/Wei9711/NegGCNs)]
-
-- **[SDGCN (IEEE TNNLS 2024)](/publication/2024-12-01-gcn-diverse-negative-samples)**: Proposed a shortest-path-based method with decomposed DPP to efficiently obtain diverse negative samples, significantly improving computational efficiency while maintaining performance. [[Paper](https://doi.org/10.1109/TNNLS.2023.3312307)] [[Code](https://github.com/Wei9711/NegGCNs)]
-
-- **[Layer-diverse Negative Sampling (TMLR 2024)](/publication/2024-08-01-layer-diverse-negative-sampling)**: Developed a layer-diverse negative sampling framework that uses space-squeezing techniques to achieve layer-wise diversity in multi-layer GNNs, dynamically changing graph topology to enhance expressiveness and reduce over-squashing. [[Paper](https://openreview.net/forum?id=WOrdoKbxh6)]
-
-</div>
-
-</details>
-
-Education
-======
-* **PhD in Computer Science**, University of Technology Sydney, 2022 – Present
-* **M.S. in Computer Science**, University of Technology Sydney, 2020 – 2022
-* **B.S. in Computer Science**, Tongji University, 2016 – 2020
-
-<!-- News
-======
-* [Add your recent news, awards, or updates here] -->
+<section class="home-section home-section--split" aria-label="Background and service">
+  <div class="profile-panel">
+    <p class="eyebrow">Background</p>
+    <h2>Education</h2>
+    <ol class="timeline">
+      <li><span>2022–2026</span><strong>Ph.D. in Computer Science</strong><small>University of Technology Sydney</small></li>
+      <li><span>2020–2022</span><strong>M.S. in Computer Science</strong><small>University of Technology Sydney</small></li>
+      <li><span>2016–2020</span><strong>B.S. in Computer Science</strong><small>Tongji University</small></li>
+    </ol>
+  </div>
+  <div class="profile-panel profile-panel--accent">
+    <p class="eyebrow">Academic service</p>
+    <h2>Community</h2>
+    <p>I contribute as a reviewer across leading machine-learning conferences and journals, including NeurIPS, AAAI, IJCAI, IEEE TPAMI, IEEE TNNLS, IEEE TCYB, and TMLR.</p>
+    <a class="section-link" href="{{ '/cv/' | relative_url }}">See full academic profile <span aria-hidden="true">→</span></a>
+  </div>
+</section>

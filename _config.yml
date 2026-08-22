@@ -26,11 +26,11 @@ author:
   avatar           : "Wei Duan_Photo_Sqr.jpg"
   name             : "Wei Duan"
   pronouns         : # example: "she/her"  
-  bio              : "PhD student at University of Technology Sydney."
+  bio              : "Postdoctoral researcher at the Australian Artificial Intelligence Institute, UTS."
   location         : "Sydney, Australia"
-  employer         : "University of Technology Sydney"
+  employer         : "Australian Artificial Intelligence Institute (AAII), UTS"
   uri              : # URL
-  email            : "wei.duan@student.uts.edu.au" 
+  email            : "wei.duan@uts.edu.au" 
 
   # Academic websites
   academia         : # URL
