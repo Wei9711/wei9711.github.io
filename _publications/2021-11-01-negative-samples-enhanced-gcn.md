@@ -7,6 +7,7 @@ excerpt: 'We propose NegGCNs, where negatively sampled nodes are directly incorp
 date: 2021-11-01
 venue: 'ISKE 2021'
 paperurl: 'https://doi.org/10.1109/ISKE54062.2021.9755440'
+code: 'https://github.com/Wei9711/NegGCNs/tree/main/1NegGCN'
 ---
 Graph neural networks (GNNs) have shown great success in graph representation learning by extracting high-level features from nodes and their topology. Many previous studies have used the message passing mechanism to fuse neighborhood information with an assumption that neighbors should share some similar behaviors and then have positive correlations. Therefore, the neighbor nodes can be considered as positive samples and most of existing methods can be viewed as using these positive samples to update new feature vectors. Along with these positive samples, there are also some hidden negative samples (non-neighborhood nodes) which also contains information for a certain node but has been ignored so far. In addition, existing studies on negative sampling for graphs only fuse the sampling results into the loss function for the model training.
 
