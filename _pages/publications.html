@@ -6,16 +6,14 @@ author_profile: true
 ---
 
 <div class="publications-intro">
-  <p>Research on graph-based multi-agent coordination, communication-efficient learning, and expressive graph neural networks.</p>
+  <p>My research spans multi-agent coordination, graph representation learning, and spatiotemporal forecasting.</p>
   {% if site.author.googlescholar %}<a class="profile-button" href="{{ site.author.googlescholar }}">Google Scholar</a>{% endif %}
 </div>
 
-{% assign current_year = "" %}
-{% for post in site.publications reversed %}
-  {% assign post_year = post.date | date: "%Y" %}
-  {% if post_year != current_year %}
-    <h2 class="publication-year">{{ post_year }}</h2>
-    {% assign current_year = post_year %}
-  {% endif %}
-  {% include publication-card.html %}
+{% assign years = site.publications | group_by_exp: "post", "post.conference_date | default: post.date | date: '%Y'" | sort: "name" %}
+{% for year in years reversed %}
+  <h2 class="publication-year">{{ year.name }}</h2>
+  {% for post in year.items reversed %}
+    {% include publication-card.html %}
+  {% endfor %}
 {% endfor %}

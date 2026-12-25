@@ -1,0 +1,6 @@
+{% assign venue = include.paper.venue_full | default: include.paper.venue %}
+{% assign year = include.paper.conference_date | default: include.paper.date | date: "%Y" %}
+{% if include.paper.accepted %}
+  Accepted at {% if include.paper.venue_full %}the {% endif %}
+{% endif %}
+<i>{{ venue }}</i>{% unless venue contains year %}, {{ year }}{% endunless %}

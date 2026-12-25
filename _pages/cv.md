@@ -9,18 +9,18 @@ redirect_from:
 
 Appointments
 ======
-* **Postdoctoral Researcher**, Australian Artificial Intelligence Institute, University of Technology Sydney, 2026 – Present
+* **Postdoctoral Research Fellow**, Australian Artificial Intelligence Institute, University of Technology Sydney, 2026 – Present
 
 Education
 ======
 * **Ph.D. in Computer Science**, University of Technology Sydney, 2022 – 2026
-  * Advisors: Prof. Jie Lu and Dr. Junyu Xuan
+  * Advisors: [Prof. Jie Lu](https://profiles.uts.edu.au/Jie.Lu) and [A/Prof Junyu Xuan](https://profiles.uts.edu.au/Junyu.Xuan)
 * **M.S. in Computer Science**, University of Technology Sydney, 2020 – 2022
 * **B.S. in Computer Science**, Tongji University, 2016 – 2020
 
 Research Interests
 ======
-Graph-based multi-agent reinforcement learning; networked multi-agent systems; communication-efficient coordination; graph neural networks; uncertainty-aware graph learning.
+Multi-agent reinforcement learning, communication-efficient coordination, graph neural networks, uncertainty-aware graph learning, and spatiotemporal forecasting.
 
 Publications
 ======

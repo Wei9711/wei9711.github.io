@@ -5,7 +5,7 @@
 .page__footer {
   @include clearfix;
   background-color: var(--global-footer-bg-color);
-  color: var(--global-text-color-light);
+  color: var(--profile-muted);
 
   float: left;
   margin-left: 0;
@@ -41,7 +41,7 @@
   }
 
   a {
-    color: inherit;
+    color: var(--global-link-color);
     text-decoration: none;
 
     &:hover {

@@ -1,29 +1,68 @@
 ---
 permalink: /
 title: "Wei Duan"
+excerpt: "Wei Duan is a Postdoctoral Research Fellow at the University of Technology Sydney studying multi-agent reinforcement learning and graph neural networks."
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I am **Wei Duan**. I received my Ph.D. degree from the [University of Technology Sydney](https://www.uts.edu.au/), Ultimo, NSW, Australia, where I was supervised by [Prof. Jie Lu](https://www.uts.edu.au/staff/jie.lu) and [Dr. Junyu Xuan](https://www.uts.edu.au/staff/junyu.xuan). I am currently a Postdoctoral Research Fellow at the [Australian Artificial Intelligence Institute (AAII)](https://www.uts.edu.au/research/centres/australian-artificial-intelligence-institute), University of Technology Sydney.
+I am a **Postdoctoral Research Fellow** at the [Australian Artificial Intelligence Institute](https://www.uts.edu.au/research/centres/australian-artificial-intelligence-institute), [University of Technology Sydney](https://www.uts.edu.au/) (UTS). I received my Ph.D. from UTS under [Prof. Jie Lu](https://profiles.uts.edu.au/Jie.Lu) and [A/Prof Junyu Xuan](https://profiles.uts.edu.au/Junyu.Xuan).
 
-I have published more than 10 papers in leading journals and conferences, including NeurIPS, ICML, AAAI, IJCAI, AAMAS, *IEEE Transactions on Neural Networks and Learning Systems* (TNNLS), and *Transactions on Machine Learning Research* (TMLR). My research interests include multi-agent reinforcement learning and graph neural networks. In particular, I develop graph-based learning methods that help intelligent agents decide **who to coordinate with, what to communicate, and how to adapt** in dynamic multi-agent systems.
+I work on **multi-agent reinforcement learning** and **graph neural networks**, with applications in traffic control and weather forecasting.
 
-Research Interests
-======
+## Recent News {#news}
 
-## Graph-based MARL
+<ul class="profile-news">
+  {% for item in site.data.news limit: 5 %}
+    <li>
+      <time datetime="{{ item.month }}">{{ item.month | append: '-01' | date: '%b %Y' }}</time>
+      <div>{{ item.text | markdownify }}</div>
+    </li>
+  {% endfor %}
+</ul>
 
-My research on multi-agent reinforcement learning (MARL) focuses on coordination in cooperative multi-agent systems. The core idea is **learning dynamic and effective coordination graphs** that capture agent dependencies and enable adaptive knowledge exchange. I study temporal, group-aware, uncertainty-aware, and communication-efficient graph structures for scalable multi-agent decision-making.
+<div class="research-heading">
+  <h2 id="research-interests">Research Interests</h2>
+  <a href="{{ '/publications/' | relative_url }}">All publications &rarr;</a>
+</div>
 
-## Diverse Negative Sampling in GNNs
+{% assign piano = site.publications | where: "url", "/publication/piano" | first %}
+<div class="research-areas">
+  <section id="graph-based-marl">
+    <img src="{{ '/images/research/coordination.webp' | relative_url }}" width="900" height="600" alt="Three traffic signals exchange messages while a fourth acts independently.">
+    <h3>Multi-agent coordination</h3>
+    <p>Which agents should communicate, and what should they share?</p>
+    <div class="research-links">
+      <a href="{% link _publications/2025-12-01-bayesian-ego-graph-inference.md %}">BayesG</a>
+      <a href="{% link _publications/2026-05-01-bandwidth-constrained-variational-message-encoding.md %}">BVME</a>
+      <a href="{% link _publications/2026-07-10-heterogeneous-information-bottleneck-coordination-graphs.md %}">HIBCG</a>
+    </div>
+  </section>
+  <section id="diverse-negative-sampling-in-gnns">
+    <img src="{{ '/images/research/sampling.webp' | relative_url }}" width="900" height="600" alt="A central node samples three distant nodes, one from each branch of the graph.">
+    <h3>Diverse negative sampling</h3>
+    <p>How can sampling distant nodes help a GNN preserve local differences?</p>
+    <div class="research-links">
+      <a href="{% link _publications/2022-02-22-learning-from-the-dark.md %}">D2GCN</a>
+      <a href="{% link _publications/2023-12-01-gcn-diverse-negative-samples.md %}">SDGCN</a>
+      <a href="{% link _publications/2024-08-01-layer-diverse-negative-sampling.md %}">LDGCN</a>
+    </div>
+  </section>
+  <section id="graph-neural-odes">
+    <img src="{{ '/images/research/forecasting.webp' | relative_url }}" width="900" height="600" alt="A graph connects weather observations near and far from the eye of a storm.">
+    <h3>Graph neural ODEs</h3>
+    <p>How far should information travel across a graph as a storm develops?</p>
+    <div class="research-links">
+      <a href="{{ piano.url | relative_url }}">PIANO</a>
+      <a href="{{ piano.paperurl }}">Paper</a>
+      <a href="{{ piano.code }}">Code</a>
+    </div>
+  </section>
+</div>
 
-My research on graph neural networks (GNNs) addresses fundamental limitations of message passing, particularly over-smoothing and over-squashing. The core idea is **using determinantal point processes (DPPs) to select diverse negative samples** from non-neighbouring nodes. These contrasting signals enrich node representations and dynamically improve information propagation across graph layers.
-
-Education
-======
+## Education
 
 * **Ph.D. in Computer Science**, University of Technology Sydney, 2022–2026
 * **M.S. in Computer Science**, University of Technology Sydney, 2020–2022

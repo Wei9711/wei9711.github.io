@@ -37,14 +37,6 @@
     }
   }
 
-  @include breakpoint($x-large) {
-    max-width: $sidebar-link-max-width;
-    width: $sidebar-link-max-width;
-    padding-right: 1em; // Add padding to prevent text overflow
-    padding-left: 1em;  // Add left padding for consistency
-    box-sizing: border-box; // Include padding in width calculation
-  }
-
   // Ensure text wraps properly and doesn't overflow
   word-wrap: break-word;
   overflow-wrap: break-word;
@@ -70,6 +62,25 @@
 
   img {
     width: 100%;
+  }
+}
+
+// A fixed sidebar and a floated article need to reserve the same column width.
+@media screen and (min-width: $sidebar-screen-min-width) {
+  #main {
+    --sidebar-width: clamp(10rem, 18vw, 12rem);
+    --sidebar-gap: 3.25rem;
+  }
+
+  .sidebar {
+    width: var(--sidebar-width);
+    margin-right: 0;
+  }
+
+  .sidebar + .page,
+  .sidebar + .archive {
+    width: calc(100% - var(--sidebar-width) - var(--sidebar-gap));
+    padding-left: 0;
   }
 }
 
@@ -318,7 +329,7 @@
     padding-right: 5px;
     padding-top: 2px;
     padding-bottom: 2px;
-    color: inherit;
+    color: var(--global-link-color);
     font-size: $type-size-5;
     text-decoration: none;
     word-wrap: break-word;
